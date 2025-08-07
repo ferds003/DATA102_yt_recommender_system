@@ -1,0 +1,10 @@
+services:
+  yt-recommender:
+    build: .
+    ports:
+      - "7860:7860"
+    volumes:
+      - .:/app
+    environment:
+      - GRADIO_ALLOW_FLAGGING=never
+    restart: unless-stopped
